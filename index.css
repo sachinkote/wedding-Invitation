@@ -759,7 +759,8 @@ section h2 {
 
 /* Special positioning for 2.jpeg */
 
+/* Move image focus vertically */
+
 .gallery-item img.center-face {
-  object-fit: cover;
-  object-position: center center;
+  object-position: center 35%;
 }
