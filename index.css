@@ -682,7 +682,7 @@ section h2 {
 
   .gallery-item img {
     object-fit: contain;
-    object-position: center;
+    object-position: top;
   }
 
   .countdown {
