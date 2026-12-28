@@ -762,8 +762,8 @@ section h2 {
 /* Move image focus vertically */
 
 .gallery-item img.center-face {
-  object-position: center 5%;
+  object-position: center 10%;
 }
 .gallery-item img.center-face2 {
-  object-position: center 5%;
+  object-position: center 10%;
 }
