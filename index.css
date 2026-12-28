@@ -756,3 +756,10 @@ section h2 {
     height: 260px;
   }
 } 
+
+/* Special positioning for 2.jpeg */
+
+.gallery-item img.center-face {
+  object-fit: cover;
+  object-position: center center;
+}
